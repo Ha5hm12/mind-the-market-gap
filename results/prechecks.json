@@ -1,0 +1,20 @@
+{
+ "rho_overall": 0.26505830207608605,
+ "rho_min": [
+  "HU",
+  -0.01633174205493883
+ ],
+ "rho_max": [
+  "FR",
+  0.4417846819228037
+ ],
+ "icc_avoid": 0.060211894035739844,
+ "icc_recycle": 0.33613523995367095,
+ "icc_wts": 0.1296894300290539,
+ "warnings": [
+  "The MLE may be on the boundary of the parameter space."
+ ],
+ "m1_converged": true,
+ "m2_converged": true,
+ "lr_slope": 405.3843039696221
+}

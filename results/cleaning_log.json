@@ -1,0 +1,79 @@
+{
+ "raw_n": 44100,
+ "raw_countries": 28,
+ "v52_no_facility": 1369,
+ "alpha_wts": 0.8195781350194788,
+ "alpha_wts_n": 41555,
+ "ineff_r": 0.3952345561832009,
+ "ineff_spearman_brown": 0.5665492650417192,
+ "flow": [
+  [
+   "Full ISSP 2020 file",
+   44100,
+   28
+  ],
+  [
+   "After removing missing: Main outcome (v53)",
+   43564,
+   28
+  ],
+  [
+   "After removing missing: Concern (v15)",
+   42936,
+   28
+  ],
+  [
+   "After removing missing: Perceived inefficacy (v30, v33)",
+   41634,
+   28
+  ],
+  [
+   "After removing missing: Sex and age",
+   41274,
+   28
+  ],
+  [
+   "After removing missing: Education",
+   40673,
+   28
+  ],
+  [
+   "After removing missing: Social position (TOPBOT)",
+   38857,
+   28
+  ]
+ ],
+ "analytic_n": 38857,
+ "analytic_countries": 28,
+ "with_urbrural_n": 36208,
+ "with_urbrural_countries": 27,
+ "dropped_pct": 11.888888888888893,
+ "analytic_min_country": [
+  "IS",
+  771
+ ],
+ "analytic_max_country": [
+  "CH",
+  3629
+ ],
+ "countries_unweighted": [
+  "CH",
+  "HR",
+  "IS",
+  "IT",
+  "JP",
+  "LT",
+  "NO",
+  "SE",
+  "TH"
+ ],
+ "zero_weights": 1,
+ "countries_trust_missing": [
+  "CN"
+ ],
+ "topbot_missing_top": {
+  "CH": 470,
+  "IS": 355,
+  "ES": 271
+ }
+}
