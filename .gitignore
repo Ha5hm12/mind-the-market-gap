@@ -1,0 +1,13 @@
+# Raw ISSP data must not be shared (GESIS terms of use)
+data/*.csv
+data/*.dta
+data/*.sav
+data/*.zip
+# Individual-level intermediate file
+results/analytic.pkl
+# Python and system clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
